@@ -1,0 +1,13 @@
+services:
+  learn_ds:
+    container_name: ${PROJECT_NAME}
+    image: ${PROJECT_NAME}:${TAG}
+    build:
+      context: .
+      args: 
+        TAG: ${TAG}
+    env_file: .env                            # host-side secrets (gitignored)
+    volumes:
+      - ./container_workspace/:/workspace      # live-reload your source
+    stdin_open: true
+    tty: true

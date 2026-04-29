@@ -1,0 +1,22 @@
+# Python virtual environment
+container_workspace/.venv/
+
+# UV cache
+container_workspace/.uv-cache/
+
+# Python artifacts
+container_workspace/.ipynb_checkpoints/
+
+# Jupyter
+.jupyter/
+
+# Environment variables
+.env
+.env.*
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Data files (if large or sensitive — remove if you want to track them)
+# data/
